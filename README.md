@@ -5,7 +5,7 @@
   <img alt="ArkTS" src="https://img.shields.io/badge/ArkTS-ArkUI-orange.svg" />
   <img alt="Devices" src="https://img.shields.io/badge/devices-phone%20%7C%20tablet-lightgrey.svg" />
   <img alt="Package" src="https://img.shields.io/badge/package-HAP-007AFF.svg" />
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1.4-2EA44F.svg" />
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.5-2EA44F.svg" />
 </p>
 
 123 云盘 HarmonyOS 客户端是一款使用 ArkTS / ArkUI 开发的非官方原生客户端，面向手机和平板，提供文件管理、上传下载、分享转存、媒体整理、在线预览、影音播放、云解压与本机工具。
@@ -49,7 +49,7 @@
 1. 打开应用，输入手机号或邮箱与密码。
 2. 登录请求直接提交给 123 云盘官方登录中心，客户端不保存明文密码。
 3. 登录成功后在本机保存访问令牌；令牌失效或退出登录后回到登录页。
-4. 密码登录触发官方安全验证时，手机号账号会进入应用内短信验证兜底流程（协议按官方网页端实现，尚未在真实风控场景验证通过）；邮箱账号需先用官方 App 完成验证。
+4. 密码登录触发官方安全验证时，手机号账号会进入应用内短信验证兜底流程（协议按官方网页端实现，已验证可用）；邮箱账号需先用官方 App 完成验证。
 
 > 本应用只提供手机号 / 邮箱加密码登录，没有扫码、短信验证码登录、第三方登录或“已有会话复用”入口；短信安全验证是密码登录后的二次验证，不是独立登录方式。
 
