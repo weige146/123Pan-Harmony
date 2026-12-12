@@ -5,7 +5,7 @@
   <img alt="ArkTS" src="https://img.shields.io/badge/ArkTS-ArkUI-orange.svg" />
   <img alt="Devices" src="https://img.shields.io/badge/devices-phone%20%7C%20tablet-lightgrey.svg" />
   <img alt="Package" src="https://img.shields.io/badge/package-HAP-007AFF.svg" />
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1.7-2EA44F.svg" />
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.8-2EA44F.svg" />
 </p>
 
 123 云盘 HarmonyOS 客户端是一款使用 ArkTS / ArkUI 开发的非官方原生客户端，面向手机和平板，提供文件管理、上传下载、分享转存、媒体整理、在线预览、影音播放、云解压与本机工具。
@@ -104,6 +104,7 @@
 - 分享成功弹窗与分享详情都带「投稿」按钮：把这条分享提交到 zy4k.com 会员投稿。只支持文件夹，且文件夹名里要有 TMDB ID（整理后写入），否则面板直接提示不能投稿。
 - 投稿内容按探测得到的事实生成：分辨率 / 来源 / 字幕轨（内封）与外挂字幕文件，备注按常见分享写法拼一行完整信息（如 `S01 1080P 蓝光原盘 REMUX FLAC 2.0 【内封简繁 + 简/繁日双语字幕】【国英双语】`）；读不到的项不填。
 - 站点按 TMDB ID 检索影片，唯一命中直接提交，多条才在面板里选；投稿的登录在 App 内置页面里完成一次，App 不接触账号密码。
+- 同一链接再次投稿会更新原来那条分享，不再新建；App 用这次分享探测到的信息覆盖旧内容，首次投稿流程不变。
 - 「我的 → 投稿」可提前登录、设置每次投稿的默认值（解锁所需积分、是否标记已完结、附加备注、转存文件夹），并切换自动 / 半自动：半自动会把链接、提取码、大小、积分、更新状态、影片、分辨率、来源、字幕与备注填进表单，确认或改完再提交。
 - 整页搜索里会带出「臻影站内资源」海报条：点进去看这部影片的 123 云盘分享，每条一键转存到上面设置的文件夹。
 
