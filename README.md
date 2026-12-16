@@ -5,7 +5,7 @@
   <img alt="ArkTS" src="https://img.shields.io/badge/ArkTS-ArkUI-orange.svg" />
   <img alt="Devices" src="https://img.shields.io/badge/devices-phone%20%7C%20tablet-lightgrey.svg" />
   <img alt="Package" src="https://img.shields.io/badge/package-HAP-007AFF.svg" />
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1.8-2EA44F.svg" />
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.11-2EA44F.svg" />
 </p>
 
 123 云盘 HarmonyOS 客户端是一款使用 ArkTS / ArkUI 开发的非官方原生客户端，面向手机和平板，提供文件管理、上传下载、分享转存、媒体整理、在线预览、影音播放、云解压与本机工具。
